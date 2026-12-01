@@ -352,6 +352,7 @@ DirectX8.1を起動できませんでした,1,33,DirectX8.1을 시작하지 못�
 %4d × %1.0f = %d,1,18,%4d × %1.0f = %d,literal
 ｘ%d,1,5,ｘ%d,literal
 %3d％,1,6,%3d％,literal
+%d％,1,5,%d％,literal
 ~C02【%s】,1,11,~C02【%s】,literal
 ~C01%s／~C02%s,1,15,~C01%s／~C02%s,literal
 %s：,1,5,%s：,literal
